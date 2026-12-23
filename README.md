@@ -1,2 +1,2 @@
-# -CINEMA-Releases
+# CINEMA-Releases
 Official CINEMA Android APK releases
